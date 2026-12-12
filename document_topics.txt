@@ -1,0 +1,570 @@
+
+======================================================================
+DOCUMENT: company_operations.md
+======================================================================
+- Global Operations & Facilities Management Manual
+  - Orion Digital Services, Inc.
+  - Executive Summary
+  - Global Facilities Management
+    - Facility Portfolio Overview
+    - Building Systems & Infrastructure
+  - Workplace Standards & Operations
+    - Office Hours & Access Management
+    - Remote Work & Hybrid Operations
+  - Safety & Emergency Management
+    - Comprehensive Safety Program
+    - Environmental Health & Safety
+  - Vendor Management & Procurement
+    - Strategic Vendor Management
+    - Procurement Procedures
+  - Quality Management & Compliance
+    - ISO 9001:2015 Implementation
+    - Regulatory Compliance
+  - Business Continuity & Disaster Recovery
+    - Business Continuity Planning
+  - Contact Information
+    - Operations Leadership
+    - Emergency Contacts
+    - External Service Providers
+  - Communication Guidelines
+    - Internal Communication
+    - Meeting Protocols
+    - External Communication
+  - Safety & Security
+    - Emergency Procedures
+    - Workplace Safety
+    - Security Measures
+  - Facilities Management
+    - Building Maintenance
+    - Equipment & Supplies
+    - Parking & Transportation
+  - Vendor Management
+    - Vendor Requirements
+    - Vendor Categories
+    - Vendor Relations
+  - Quality Management
+    - Quality Standards
+    - Process Documentation
+    - Continuous Improvement
+  - Compliance & Legal
+    - Regulatory Compliance
+    - Legal Requirements
+    - Documentation Requirements
+  - Business Continuity
+    - Disaster Recovery
+    - Business Interruption
+    - Crisis Management
+  - Advanced Emergency Response Procedures
+    - Emergency Response Team Structure
+      - Crisis Management Team
+      - Emergency Contact Hierarchy
+    - Detailed Emergency Procedures
+      - Fire Emergency Response
+      - Medical Emergency Response
+      - Security Threat Response
+    - Advanced Facility Management
+      - Building Systems Monitoring
+        - HVAC System Management
+        - Electrical System Management
+        - Plumbing System Management
+      - Space Planning & Utilization
+        - Workspace Optimization
+        - Environmental Controls
+    - Advanced Vendor Management
+      - Vendor Qualification Process
+        - Pre-Qualification Requirements
+        - Vendor Performance Evaluation
+- Vendor Scorecard Template
+      - Contract Management System
+        - Contract Lifecycle Management
+        - Service Level Agreements (SLAs)
+    - Advanced Quality Management
+      - ISO 9001:2015 Implementation
+        - Quality Management System Structure
+        - Process Documentation Standards
+- Process Documentation Template
+      - Continuous Improvement Framework
+        - Improvement Methodologies
+        - Improvement Project Management
+    - Advanced Compliance Management
+      - Regulatory Compliance Framework
+        - Compliance Areas
+        - Compliance Monitoring System
+- Compliance Monitoring Dashboard
+      - Audit Management
+        - Internal Audit Program
+        - External Audit Management
+  - Contact Information
+    - Operations Department
+    - Emergency Contacts
+    - External Services
+
+======================================================================
+DOCUMENT: customer_service_guide.md
+======================================================================
+- Global Customer Success & Support Operations Manual
+  - Orion Digital Services, Inc.
+  - Executive Summary
+  - Service Level Agreements & Response Commitments
+    - Tier-Based Service Levels
+    - Quality Metrics & Performance Standards
+  - Customer Support Channels & Infrastructure
+    - Multi-Channel Support Architecture
+    - Support Technology Stack
+  - Issue Classification & Escalation Procedures
+    - Priority Classification Matrix
+    - Escalation Management Framework
+  - Customer Communication
+    - Initial Response Templates
+      - Acknowledgment
+      - Resolution
+    - Follow-up Procedures
+  - Knowledge Base Management
+    - Article Categories
+    - Content Standards
+    - Review Process
+  - Performance Metrics
+    - Key Performance Indicators (KPIs)
+    - Quality Metrics
+    - Customer Metrics
+  - Training & Development
+    - New Agent Training
+    - Ongoing Training
+    - Certification Programs
+  - Tools & Systems
+    - Customer Relationship Management (CRM)
+    - Knowledge Management
+    - Communication Tools
+  - Advanced Troubleshooting Procedures
+    - Complex Technical Issues
+      - Database Connectivity Problems
+      - Performance Issues
+    - Customer Communication Templates
+      - Escalation Notification Template
+      - Customer Satisfaction Survey Template
+  - Quality Assurance Procedures
+    - Call Monitoring & Evaluation
+      - Monitoring Criteria
+      - Evaluation Scoring
+      - Coaching Process
+    - Knowledge Base Maintenance
+      - Content Lifecycle Management
+      - Content Quality Standards
+  - Advanced Customer Segmentation
+    - Customer Tier Management
+      - Platinum Customers
+      - Gold Customers
+      - Silver Customers
+      - Bronze Customers
+    - Customer Health Monitoring
+      - Health Score Components
+      - Health Score Calculation
+      - Intervention Triggers
+  - Contact Information
+    - Support Team
+    - Escalation Contacts
+    - External Partners
+
+======================================================================
+DOCUMENT: finance_procedures.md
+======================================================================
+- Enterprise Finance & Accounting Operations Manual
+  - Orion Digital Services, Inc.
+  - Executive Summary
+  - Financial Reporting & Accounting Framework
+    - Chart of Accounts Structure
+    - Accounting Standards & Policies
+  - Internal Controls & SOX Compliance
+    - Segregation of Duties Framework
+    - SOX Compliance Requirements
+  - Treasury & Cash Management
+    - Cash Management Strategy
+    - Working Capital Management
+  - Tax Compliance & Planning
+    - Tax Strategy & Compliance
+    - Tax Planning & Optimization
+  - Financial Planning & Analysis
+    - Budget Management Process
+    - Financial Reporting
+  - Contact Information
+    - Finance Leadership
+    - Finance Services
+    - External Service Providers
+  - Travel Policy
+    - Pre-Travel Approval
+    - Travel Booking
+    - Per Diem Rates
+    - Travel Documentation
+  - Budget Management
+    - Annual Budget Process
+    - Budget Categories
+    - Budget Approval Levels
+    - Budget Monitoring
+  - Invoice Processing
+    - Vendor Invoice Requirements
+    - Invoice Approval Process
+    - Payment Methods
+  - Financial Reporting
+    - Monthly Reports
+    - Quarterly Reports
+    - Annual Reports
+  - Procurement Procedures
+    - Purchase Orders
+    - Vendor Management
+    - Contract Management
+  - Payroll Procedures
+    - Payroll Schedule
+    - Time Tracking
+    - Deductions
+  - Tax Compliance
+    - Sales Tax
+    - Income Tax
+    - Payroll Taxes
+  - Audit Procedures
+    - Internal Controls
+    - External Audit
+    - Compliance Monitoring
+  - Advanced Accounting Procedures
+    - Chart of Accounts Structure
+      - Asset Accounts
+      - Liability Accounts
+      - Equity Accounts
+      - Revenue Accounts
+      - Expense Accounts
+    - Advanced Financial Controls
+      - Segregation of Duties Matrix
+- Segregation of Duties Control Matrix
+      - Authorization Limits
+    - Advanced Budget Management
+      - Zero-Based Budgeting Process
+      - Budget Variance Analysis
+- Budget Variance Analysis Template
+    - Advanced Financial Reporting
+      - Management Reporting Package
+- Monthly Management Report Structure
+      - Financial Statement Preparation
+        - Income Statement Template
+- Income Statement Structure
+    - Advanced Cash Management
+      - Cash Flow Forecasting
+- 13-Week Cash Flow Forecast
+      - Working Capital Management
+        - Accounts Receivable Management
+        - Inventory Management
+    - Advanced Tax Management
+      - Tax Planning Strategies
+      - Tax Compliance Procedures
+- Tax Compliance Calendar
+    - Advanced Audit Procedures
+      - Internal Audit Program
+- Internal Audit Schedule
+      - External Audit Coordination
+    - Advanced Financial Analysis
+      - Financial Ratio Analysis
+- Financial Ratio Dashboard
+  - Contact Information
+    - Finance Department
+    - External Contacts
+    - Office Hours
+
+======================================================================
+DOCUMENT: hr_handbook.md
+======================================================================
+- Global Human Resources & Talent Management Manual
+  - Orion Digital Services, Inc.
+  - Executive Summary
+  - Talent Acquisition & Onboarding
+    - Recruitment Strategy & Process
+    - Onboarding Excellence
+  - Employee Relations & Engagement
+    - Performance Management
+    - Employee Engagement & Culture
+  - Compensation & Benefits
+    - Compensation Philosophy
+    - Benefits Administration
+  - Learning & Development
+    - Professional Development Framework
+    - Career Development
+  - HR Operations & Compliance
+    - Employment Law Compliance
+    - HR Technology & Systems
+  - Contact Information
+    - HR Leadership
+    - HR Services
+    - Emergency Contacts
+    - External Service Providers
+
+======================================================================
+DOCUMENT: it_support_guide.md
+======================================================================
+- Enterprise IT Support & Service Management Manual
+  - Orion Digital Services, Inc.
+  - Executive Summary
+  - Service Management Framework
+    - ITIL 4 Service Management
+    - Service Level Agreements (SLAs)
+  - Service Desk Operations
+    - Multi-Channel Support Architecture
+    - Incident Management Process
+  - Technical Support Operations
+    - Infrastructure Support
+    - Application Support
+  - Security Operations
+    - Security Incident Response
+    - Access Management
+  - Device Management & Support
+    - Endpoint Management
+    - Software Management
+  - Contact Information
+    - IT Leadership
+    - IT Support Services
+    - Emergency Contacts
+    - External Service Providers
+  - Account Management
+    - Password Requirements
+    - Account Setup
+    - Account Lockouts
+  - Hardware & Equipment
+    - Computer Standards
+    - Equipment Requests
+    - Mobile Devices
+  - Software & Applications
+    - Standard Software Suite
+    - Software Installation
+    - Cloud Services
+  - Network & Security
+    - Network Access
+    - Security Policies
+    - Data Protection
+  - Troubleshooting Common Issues
+    - Email Problems
+    - Printer Issues
+    - Slow Computer Performance
+    - Network Connectivity
+  - Remote Work Support
+    - VPN Setup
+    - Remote Desktop
+    - Video Conferencing
+  - Security Incidents
+    - Reporting Security Issues
+    - Common Security Threats
+    - Incident Response
+  - Backup & Recovery
+    - Data Backup
+    - Data Recovery
+  - Advanced IT Support Procedures
+    - Service Level Management
+      - Service Level Agreements (SLAs)
+- IT Service Level Agreements
+    - Advanced Troubleshooting Procedures
+      - Network Infrastructure Troubleshooting
+        - Network Connectivity Issues
+      - Server Administration Procedures
+        - Windows Server Management
+- Server Health Check Script
+- Check system resources
+- Check services status
+- Check event logs
+- Check disk health
+        - Linux Server Management
+- Server Health Check Script
+- System information
+- Memory usage
+- Disk usage
+- CPU usage
+- Network connections
+- Service status
+- Log analysis
+    - Advanced Security Procedures
+      - Security Incident Response Plan
+        - Incident Classification
+- Security Incident Classification
+        - Incident Response Procedures
+      - Advanced Threat Protection
+        - Endpoint Detection and Response (EDR)
+- EDR Configuration
+        - Network Security Monitoring
+- Network Security Configuration
+    - Advanced System Administration
+      - Active Directory Management
+        - User Account Lifecycle
+- AD User Lifecycle Management
+        - Group Policy Management
+- Group Policy Configuration
+      - Cloud Infrastructure Management
+        - AWS Management Procedures
+- AWS Infrastructure Management
+    - Advanced Backup and Recovery
+      - Comprehensive Backup Strategy
+        - Backup Types and Schedules
+- Backup Strategy Configuration
+        - Disaster Recovery Procedures
+- Disaster Recovery Plan
+    - Advanced Monitoring and Alerting
+      - Comprehensive Monitoring Setup
+        - Infrastructure Monitoring
+- Monitoring Configuration
+        - Application Performance Monitoring
+- APM Configuration
+  - Contact Information
+    - IT Support Team
+    - Emergency Contacts
+    - Office Locations
+    - External Service Providers
+
+======================================================================
+DOCUMENT: sample_policy.md
+======================================================================
+- Global People & Policy Manual — Orion Digital Services, Inc.
+  - Company Overview
+  - Employment and Hiring Policies
+  - Compensation and Benefits
+  - Workplace Standards and Remote Work
+  - Code of Conduct
+  - IT Security and Data Protection
+  - Health & Safety
+  - Leave and Time‑Off Policies
+  - Disciplinary and Grievance Procedures
+  - Policy Administration
+  - Appendices (Summaries)
+
+======================================================================
+DOCUMENT: technical_documentation.md
+======================================================================
+- Enterprise Technology Architecture & Operations Manual
+  - Orion Digital Services, Inc.
+  - Executive Summary
+  - System Architecture & Infrastructure
+    - Global Infrastructure Overview
+    - Core Technology Stack
+  - API Architecture & Management
+    - API Design Standards
+    - API Security & Authentication
+  - Database Architecture & Management
+    - Database Design Standards
+    - Data Management & Compliance
+  - Security Architecture & Compliance
+    - Security Framework
+    - Incident Response & Security Operations
+  - Monitoring & Observability
+    - Application Performance Monitoring
+    - Log Management & Analysis
+  - Contact Information
+    - Technology Leadership
+    - Emergency Contacts
+    - External Service Providers
+  - API Documentation
+    - Authentication
+    - Core Endpoints
+      - User Management
+      - Authentication
+      - Data Management
+    - Response Format
+    - Error Handling
+  - Database Schema
+    - Users Table
+    - Documents Table
+    - Conversations Table
+  - Deployment Procedures
+    - Development Deployment
+- 1. Pull latest code
+- 2. Install dependencies
+- 3. Run tests
+- 4. Build application
+- 5. Deploy to development
+    - Production Deployment
+- 1. Create release branch
+- 2. Update version numbers
+- 3. Run full test suite
+- 4. Build for production
+- 5. Deploy to staging
+- 6. Run smoke tests
+- 7. Deploy to production
+    - Rollback Procedures
+- 1. Identify previous stable version
+- 2. Create rollback branch
+- 3. Deploy previous version
+- 4. Verify system stability
+- 5. Notify stakeholders
+  - Monitoring & Logging
+    - Application Monitoring
+    - Log Levels
+    - Log Format
+    - Alerting Rules
+  - Security Guidelines
+    - Authentication Security
+    - Data Security
+    - Network Security
+    - Application Security
+  - Troubleshooting Guide
+    - Common Issues
+      - High Memory Usage
+- Check memory usage
+- Check for memory leaks
+- Use Chrome DevTools to analyze heap
+- Restart application
+      - Database Connection Issues
+- Check database status
+- Check connection pool
+- Restart database service
+      - Slow Query Performance
+      - Application Crashes
+- Check application logs
+- Check system resources
+- Restart application
+    - Performance Optimization
+      - Database Optimization
+      - Application Optimization
+  - Backup & Recovery
+    - Backup Strategy
+    - Recovery Procedures
+- Database recovery
+- File recovery
+- Full system recovery
+- 1. Restore database
+- 2. Restore files
+- 3. Restore configuration
+- 4. Restart services
+- 5. Verify functionality
+    - Disaster Recovery
+  - Advanced System Architecture
+    - Microservices Architecture
+      - Service Breakdown
+      - Service Communication
+- Service mesh configuration
+    - Container Orchestration
+      - Kubernetes Deployment
+      - Auto-scaling Configuration
+  - Advanced API Documentation
+    - API Versioning Strategy
+      - Version Management
+      - API Endpoints by Version
+        - v2.1 Endpoints
+    - Advanced Authentication & Authorization
+      - OAuth 2.0 Implementation
+      - Role-Based Access Control (RBAC)
+  - Advanced Database Management
+    - Database Optimization Strategies
+      - Indexing Strategy
+      - Query Optimization Examples
+    - Database Backup & Recovery Procedures
+      - Automated Backup Script
+- Advanced backup script with compression and encryption
+- Create backup directory
+- Full database backup
+- Encrypt backup
+- Remove unencrypted backup
+- Upload to S3
+- Clean up old local backups
+- Verify backup integrity
+  - Advanced Monitoring & Observability
+    - Application Performance Monitoring (APM)
+      - Custom Metrics Collection
+      - Distributed Tracing
+    - Advanced Security Implementation
+      - Security Headers Configuration
+      - Input Validation & Sanitization
+  - Contact Information
+    - Technical Team
+    - Emergency Contacts
+    - External Service Providers
